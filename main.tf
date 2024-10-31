@@ -132,7 +132,7 @@ resource "google_compute_ssl_certificate" "default" {
   certificate = var.certificate
 
   lifecycle {
-    create_before_destroy = true
+    create_before_destroy = false
   }
 }
 
@@ -357,4 +357,3 @@ resource "google_compute_region_network_endpoint_group" "serverless_negs" {
     create_before_destroy = true
   }
 }
-

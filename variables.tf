@@ -110,7 +110,6 @@ variable "backends" {
       type    = string, // cloud-run, cloud-function and app-engine
       service = object({ name : string, version : optional(string) })
     })), [])
-
     iap_config = optional(object({
       enable               = bool
       oauth2_client_id     = optional(string)
